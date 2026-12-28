@@ -1,6 +1,6 @@
 # Hive planner / Planeador de colmena
  
-**[▶ Open the planner / Abrir el planeador](https://erickbolanosg.github.io/hive_planner/)**
+**[🐝 Open the planner / Abrir el planeador](https://erickbolanosg.github.io/hive_planner/)**
  
 [English](#english) · [Español](#español)
  
